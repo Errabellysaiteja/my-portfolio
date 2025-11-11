@@ -37,7 +37,7 @@ const Navbar = () => {
                         href="/"
                         className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
                     >
-                        Bhanu Teja Errabelly
+                        Sai Teja Errabelly
                     </a>
                     <button
                         onClick={() => setIsOpen(!isOpen)}

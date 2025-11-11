@@ -42,7 +42,7 @@ const CopyEmailButton = () => {
                         transition={{ duration: 0.1 }}
                     >
                         <img src="assets/copy.svg" className="w-5" alt="copy icon" />
-                        bhanutejaerrabelly@gmail.com
+                        saiteja93926@gmail.com
                     </motion.p>
                 )}
             </AnimatePresence>

@@ -18,7 +18,7 @@ const HeroText = () => {
                     animate="visible"
                     transition={{ delay: 1 }}
                 >
-                    Hi I'm Bhanu
+                    Hi I'm Sai Teja
                 </motion.h1>
                 <div className="flex flex-col items-start">
                     <motion.p
@@ -28,7 +28,7 @@ const HeroText = () => {
                         animate="visible"
                         transition={{ delay: 1.2 }}
                     >
-                        A Developer <br /> Dedicated to Android
+                        A Developer <br /> Dedicated to Innovation
                     </motion.p>
                     <motion.div
                         variants={variants}
@@ -61,7 +61,7 @@ const HeroText = () => {
                     animate="visible"
                     transition={{ delay: 1 }}
                 >
-                    Hi,I'm Bhanu
+                    Hi,I'm Sai Teja
                 </motion.p>
                 <div>
                     <motion.p

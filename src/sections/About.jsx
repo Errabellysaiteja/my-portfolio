@@ -17,9 +17,9 @@ const About = () => {
                         className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
                     />
                     <div className="z-10">
-                        <p className="headtext">Hi, I'm Bhanu teja Errabelly</p>
+                        <p className="headtext">Hi, I'm Sai Teja Errabelly</p>
                         <p className="subtext">
-                            A passionate Mobile and Web Developer with hands-on experience in building scalable and performant applications across Android, iOS, and web platforms. Over the past few years, I’ve worked on diverse projects ranging from enterprise-grade apps to innovative AI-powered tools, contributing to the entire development cycle — from architecture to deployment.
+                            A passionate Full Stack Web Developer and Machine Learning Enthusiast with hands-on experience in building responsive, secure, and high-performing applications. Over the past few years, I’ve worked on diverse projects — from developing MERN-based web applications to implementing AI-driven solutions for real-world problems. My experience spans the complete development cycle, including frontend design, backend integration, API development, and cloud deployment using AWS.
                         </p>
                     </div>
                     <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
